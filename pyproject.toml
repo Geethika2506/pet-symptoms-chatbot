@@ -1,0 +1,33 @@
+[project]
+name = "petcare-ai-core"
+version = "0.1.0"
+description = "Pet Care AI — AI-powered pet health analysis and monitoring platform"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    # Web framework
+    "fastapi>=0.135",
+    "uvicorn[standard]>=0.42",
+    # Configuration
+    "pydantic-settings>=2.13",
+    # LLM
+    "langchain-openai>=1.1",
+    "openai>=2.28",
+    # Database
+    "psycopg[binary,pool]>=3.3",
+    # Authentication
+    "pyjwt>=2.12",
+    # HTTP client (service-to-service calls)
+    "httpx>=0.28",
+    # Image processing
+    "pillow>=12.1",
+    "python-multipart>=0.0.22",
+    # Dataset handling
+    "datasets>=2.14",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
